@@ -126,7 +126,7 @@ export function ProblemClient({ slug }: ProblemClientProps) {
   const renderVisualizer = () => {
     const topExtras = renderStateViewer();
     const wrappedTopExtras = topExtras ? (
-      <div className="absolute top-4 left-4 z-50 bg-[#1e1e1e]/90 backdrop-blur-sm border border-[#333] rounded-lg p-3 shadow-lg min-w-[200px]">
+      <div className="absolute top-4 right-4 z-50 bg-[#1e1e1e]/90 backdrop-blur-sm border border-[#333] rounded-lg p-3 shadow-lg min-w-[200px]">
         <div className="text-[10px] font-bold text-[#888] uppercase tracking-wider mb-2 border-b border-[#333] pb-1">State Variables</div>
         {topExtras}
       </div>
